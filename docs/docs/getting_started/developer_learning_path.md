@@ -49,13 +49,17 @@ The following set of resources consisting of links to past Open Horizon meetings
 
       2. [How to use](../../common-requests/use.md).
 
-   c. Using the all-in-one deployment (for the hands on practicals next)
+   c. Best practices
+
+      1. [Edge-native development best practices](../developing/best_practices.md)
+
+   d. Using the all-in-one deployment (for the hands on practicals next)
 
       1. [Recording ](https://zoom.us/rec/play/IlrDE_zkKkCcjYrqNp5RSo1-Up2EcIrkTlMndE3BtjtPK8GvZ8FGD3914gZGjZMRp4rltFFrslaEo5Xq.0QGVy6YtQRaZTZ55?startTime=1598534658000&_x_zm_rtaid=oC4Wb8hjTtCHn49H1M6i9g.1613742221653.b2e466b17a6979e0fba21e9209e5acfc&_x_zm_rhtaid=626) from the Management Hub WG.
 
       2. [Readme](../mgmt-hub/docs/index.md) guide.
 
-   d. Hands on practical
+   e. Hands on practical
 
       1. [Demo ](https://www.youtube.com/watch?v=Fk9zJyExELU&list=PLgohd895XSUddtseFy4HxCqTqqlYfW8Ix&index=3) - without policies.
 
