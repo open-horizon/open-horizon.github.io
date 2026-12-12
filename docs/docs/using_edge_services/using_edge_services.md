@@ -17,3 +17,4 @@ These examples show you how to deploy and use edge services:
 
 * [Edge service examples](additional_examples.md)
 * [Deploying edge services](detailed_policy.md)
+* [Multi-architecture service deployment](multi_architecture.md)
