@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://open-horizon.github.io/docs/anax/docs/overview/">
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../../../hub/prepare_for_edge_nodes/">
       
       
-        <link rel="next" href="../../../hub/prepare_for_edge_nodes/">
+        <link rel="next" href="../installing_agent_on_edge_cluster/">
       
       
         
@@ -217,7 +217,7 @@
       <li class="md-source__fact md-source__fact--stars">79</li>
       
       
-      <li class="md-source__fact md-source__fact--forks">105</li>
+      <li class="md-source__fact md-source__fact--forks">106</li>
       
     </ul>
     
@@ -1722,6 +1722,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../hub/prepare_for_edge_nodes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prepare for setting up edge nodes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1904,34 +1932,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../hub/prepare_for_edge_nodes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Prepare for setting up edge nodes
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -2784,14 +2784,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../node_management_overview/" class="md-nav__link">
+      <a href="../agentfile_manifest/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Using NMPs to upgrade agents automatically
+    JSON representation of an upgrade manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../node_management_status/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JSON representation of an NMP status
   
 
     
@@ -2840,42 +2868,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../agentfile_manifest/" class="md-nav__link">
+      <a href="../node_management_overview/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    JSON representation of an upgrade manifest
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../node_management_status/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON representation of an NMP status
+    Using NMPs to upgrade agents automatically
   
 
     
@@ -7072,7 +7072,7 @@
 <p>Next, the script will download the certificate, which is named <code>agent-install.crt</code> by default, from the CSS on the management hub if it is not already present in the install directory. The script will then update the horizon defaults in <code>/etc/default/horizon</code> and set the port for anax to run on if the agent is being installed natively. For container installs, the anax port is always exposed on the container port 8081.</p>
 <p>The last step before installation is downloading the necessary packages if they are not already in the installation directory. The <strong>horizon</strong> and <strong>horizon-cli</strong> packages are downloaded by default, except for container installs on Linux, MacOS installs, or if the user specifies the <code>-C</code> flag. In those cases, only the <strong>horizon-cli</strong> package is installed.</p>
 <p>The script will download the package(s) from the location specified by <code>-i</code>. If it was set to <code>'css:'</code> (with or without a path appended) it will download the package(s) from the CSS on the management hub. If <code>https://github.com/open-horizon/anax/releases/&lt;release&gt;</code> was specified, it will get the specified package version(s) from the anax releases repo. If it was set to an APT repo, the script will add the key for the APT repository and install the package(s) using the APT repo. (Note: APT installs are only compatible with Ubuntu, Debian and Raspbian Linux installs.)</p>
-<p>On Ubuntu, Debian and Raspbian Linux, if the user spcified an APT repo, the package(s) will have already been installed using the APT repo. On all other Linux installs, the <strong>horizon</strong> and/or <strong>horizon-cli</strong> packages will be installed using the downloaded packages obtained from either the anax releases or the CSS.</p>
+<p>On Ubuntu, Debian and Raspbian Linux, if the user specified an APT repo, the package(s) will have already been installed using the APT repo. On all other Linux installs, the <strong>horizon</strong> and/or <strong>horizon-cli</strong> packages will be installed using the downloaded packages obtained from either the anax releases or the CSS.</p>
 <p>If the package(s) being installed are an older version than those currently installed, the script will prompt the user if they want to continue. If it is a batch install, the older version will not be installed unless <code>-f</code> was specified. If the package version is equal to the currently installed version, the script will show a warning and exit.</p>
 <p>On Linux container installs and MacOS installs, the <code>HORIZON_URL</code> variable is set to <a href="http://localhost:8081">http://localhost:8081</a> so that the <code>hzn</code> CLI will be able to reach the agent running in the container. The container is then started and the script waits for the agent to start up. On all other Linux installs, the script checks if new packages were installed or if the horizon defaults in <code>/etc/default/horizon</code> were changed. If either is true, the agent is restarted before registration.</p>
 <p>After installation and configuration is complete, a node is created in the Exchange, and is registered with the pattern or policy, if specified. If -w \&lt;service name&gt; is specified, the script will wait until the specified service begins executing on the node.</p>
@@ -7186,7 +7186,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Edge node agents (anax)">
+          <a href="../../../hub/prepare_for_edge_nodes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Prepare for setting up edge nodes">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -7196,20 +7196,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Edge node agents (anax)
+                Prepare for setting up edge nodes
               </div>
             </div>
           </a>
         
         
           
-          <a href="../../../hub/prepare_for_edge_nodes/" class="md-footer__link md-footer__link--next" aria-label="Next: Prepare for setting up edge nodes">
+          <a href="../installing_agent_on_edge_cluster/" class="md-footer__link md-footer__link--next" aria-label="Next: Installing the agent on an edge cluster">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Prepare for setting up edge nodes
+                Installing the agent on an edge cluster
               </div>
             </div>
             <div class="md-footer__button md-icon">

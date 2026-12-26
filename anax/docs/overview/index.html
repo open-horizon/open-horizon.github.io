@@ -1712,14 +1712,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../docs/anax/docs/overview/" class="md-nav__link">
+      <a href="../../../docs/hub/prepare_for_edge_nodes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Installing an agent on an edge device
+    Prepare for setting up edge nodes
   
 
     
@@ -1740,14 +1740,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../docs/hub/prepare_for_edge_nodes/" class="md-nav__link">
+      <a href="../../../docs/anax/docs/overview/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Prepare for setting up edge nodes
+    Installing an agent on an edge device
   
 
     
@@ -2608,14 +2608,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../docs/anax/docs/node_management_overview/" class="md-nav__link">
+      <a href="../../../docs/anax/docs/agentfile_manifest/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Using NMPs to upgrade agents automatically
+    JSON representation of an upgrade manifest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../docs/anax/docs/node_management_status/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JSON representation of an NMP status
   
 
     
@@ -2664,42 +2692,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../docs/anax/docs/agentfile_manifest/" class="md-nav__link">
+      <a href="../../../docs/anax/docs/node_management_overview/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    JSON representation of an upgrade manifest
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../../docs/anax/docs/node_management_status/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    JSON representation of an NMP status
+    Using NMPs to upgrade agents automatically
   
 
     
@@ -6882,7 +6882,7 @@
 {:child: .link .ulchildlink}</p>
 <h1 id="installing-an-agent-on-an-edge-device">Installing an agent on an edge device<a class="headerlink" href="#installing-an-agent-on-an-edge-device" title="Permanent link">&para;</a></h1>
 <h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
-<p>The edge node agent-install script:</p>
+<p>The edge node agent-install script script:</p>
 <ul>
 <li>Verifies prerequisites and configuration information</li>
 <li>Installs the agent packages appropriate for the edge node</li>
@@ -6897,7 +6897,7 @@
 <p>This script needs to be run with <code>sudo -s</code> to work properly.</p>
 <p>The script will first extract files from a given tar file specified with <code>-z</code>. This script checks all its arguments and variables. If a required environment variable is not defined, the script will use the value in the configuration file, if present. If required information is not specified, the script exits. If non-required information is missing, the script will continue with a warning.</p>
 <p>The script then detects the active operation system, version, and architecture, and begins the agent installation process. If there is a node id mapping file, the script will check for its node id using its hostname then ip address if its hostname is not found. If a node id mapping file is found this is assumed to be a batch install and there will be no user prompts.</p>
-<p>For container installs on Linux, the script checks for Docker or Podman and jq. On Ubuntu, Debian and Raspbian installs, the script will install these if missing. On RHEL, CentOS and Fedora installs, the user must install these before running this script. On MacOS installs, which are always installed as container, the script checks for Docker or Podman, jq and socat, exiting if any are not installed.</p>
+<p>For container installs on Linux, the script checks for Docker or Podman and jq. On Ubuntu, Debian and Raspbian installs, the script will install these if missing. On RHEL, CentOS and Fedora installs, the user must install these before running this script. On MacOS installs, which is always installed as container, the script checks for Docker or Podman, jq and socat, exiting if any are not installed.</p>
 <p>Before starting the installation, <code>agent-install.sh</code> checks if the node is already registered. In that case, it queries if a user wants to overwrite the current node configuration. If the response is <code>yes</code>, the node is unregistered, and the packages and configuration are updated. If it is a batch install, or the user responds <code>no</code> to the prompt, the script will install without overwriting the existing node configuration.</p>
 <p>Next, the script will download the certificate, which is named <code>agent-install.crt</code> by default, from the CSS on the management hub if it is not already present in the install directory. The script will then update the horizon defaults in <code>/etc/default/horizon</code> and set the port for anax to run on if the agent is being installed natively. For container installs, the anax port is always exposed on the container port 8081.</p>
 <p>The last step before installation is downloading the necessary packages if they are not already in the installation directory. The <strong>horizon</strong> and <strong>horizon-cli</strong> packages are downloaded by default, except for container installs on Linux, MacOS installs, or if the user specifies the <code>-C</code> flag. In those cases, only the <strong>horizon-cli</strong> package is installed.</p>

@@ -4298,7 +4298,7 @@ Following are the fields in the JSON representation of a manifest:
 
 ## Example
 
-The following is an example of a manifest json file. This would be a common case for a user who wants to upgrade Debian-based agents. In the `softwareUpgrade` section, the files include the agent-install.sh script and the Horizon agent software packages. The agent-install.sh script is not always necessary to include unless there was a change to the file. The Horizon agent software package includes the `horizon` and `horizon-cli` packages for an amd64 Debian-based agent. The version is set to 2.30.0, which means that only this version will be searched for in the Management Hub. If this version does not exist for both files, then the upgrade job will fail, so it is important to make sure and run the `hzn nodemanagement agentfiles` set of commands to check filenames and versioning. Similarily, the `certificateUpgrade` and `configurationUpgrade` sections define the most common case for certificate and config upgrades. Typically, an agent will want to keep up-to-date with the latest cert and config so that it can connect to the Management Hub, but there are cases where the filename or version is different than what is displayed in the json example.
+The following is an example of a manifest json file. This would be a common case for a user who wants to upgrade Debian-based agents. In the `softwareUpgrade` section, the files include the agent-install.sh script and the Horizon agent software packages. The agent-install.sh script is not always necessary to include unless there was a change to the file. The Horizon agent software package includes the `horizon` and `horizon-cli` packages for an amd64 Debian-based agent. The version is set to 2.30.0, which means that only this version will be searched for in the Management Hub. If this version does not exist for both files, then the upgrade job will fail, so it is important to make sure and run the `hzn nodemanagement agentfiles` set of commands to check filenames and versioning. Similarly, the `certificateUpgrade` and `configurationUpgrade` sections define the most common case for certificate and config upgrades. Typically, an agent will want to keep up-to-date with the latest cert and config so that it can connect to the Management Hub, but there are cases where the filename or version is different than what is displayed in the json example.
 
 ```
 {
@@ -9134,7 +9134,7 @@ hzn exchange node management status <node-name>
 ### Optional flags
 
 - `--long, -l`: Display the entire contents of each node management policy status object.
-- `--policy, -p`: Filter output to include just this one node managment policy. Use with `--long` flag to display entire content of a single node management policy status object.
+- `--policy, -p`: Filter output to include just this one node management policy. Use with `--long` flag to display entire content of a single node management policy status object.
 
 **Note**: The two commands in this section are for listing the status of a NMP as that status exists in the Exchange. To see the status that is stored on the node itself, see the section **Listing the local status of NMP currently stored in the Exchange** below.
 
@@ -9249,7 +9249,7 @@ The last step before installation is downloading the necessary packages if they 
 
 The script will download the package(s) from the location specified by `-i`. If it was set to `'css:'` (with or without a path appended) it will download the package(s) from the CSS on the management hub. If `https://github.com/open-horizon/anax/releases/<release>` was specified, it will get the specified package version(s) from the anax releases repo. If it was set to an APT repo, the script will add the key for the APT repository and install the package(s) using the APT repo. (Note: APT installs are only compatible with Ubuntu, Debian and Raspbian Linux installs.)
 
-On Ubuntu, Debian and Raspbian Linux, if the user spcified an APT repo, the package(s) will have already been installed using the APT repo. On all other Linux installs, the **horizon** and/or **horizon-cli** packages will be installed using the downloaded packages obtained from either the anax releases or the CSS.
+On Ubuntu, Debian and Raspbian Linux, if the user specified an APT repo, the package(s) will have already been installed using the APT repo. On all other Linux installs, the **horizon** and/or **horizon-cli** packages will be installed using the downloaded packages obtained from either the anax releases or the CSS.
 
 If the package(s) being installed are an older version than those currently installed, the script will prompt the user if they want to continue. If it is a batch install, the older version will not be installed unless `-f` was specified. If the package version is equal to the currently installed version, the script will show a warning and exit.
 

@@ -98,7 +98,7 @@ hzn exchange node management status <node-name>
 ### Optional flags
 
 - `--long, -l`: Display the entire contents of each node management policy status object.
-- `--policy, -p`: Filter output to include just this one node managment policy. Use with `--long` flag to display entire content of a single node management policy status object.
+- `--policy, -p`: Filter output to include just this one node management policy. Use with `--long` flag to display entire content of a single node management policy status object.
 
 **Note**: The two commands in this section are for listing the status of a NMP as that status exists in the Exchange. To see the status that is stored on the node itself, see the section **Listing the local status of NMP currently stored in the Exchange** below.
 

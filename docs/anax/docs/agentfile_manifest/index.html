@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://open-horizon.github.io/docs/anax/docs/agentfile_manifest/">
       
       
-        <link rel="prev" href="../node_management_policy/">
+        <link rel="prev" href="../upgrading_agents_automatically/">
       
       
         <link rel="next" href="../node_management_status/">
@@ -217,7 +217,7 @@
       <li class="md-source__fact md-source__fact--stars">79</li>
       
       
-      <li class="md-source__fact md-source__fact--forks">105</li>
+      <li class="md-source__fact md-source__fact--forks">106</li>
       
     </ul>
     
@@ -1725,14 +1725,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../overview/" class="md-nav__link">
+      <a href="../../../hub/prepare_for_edge_nodes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Installing an agent on an edge device
+    Prepare for setting up edge nodes
   
 
     
@@ -1753,14 +1753,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../hub/prepare_for_edge_nodes/" class="md-nav__link">
+      <a href="../overview/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Prepare for setting up edge nodes
+    Installing an agent on an edge device
   
 
     
@@ -2618,62 +2618,6 @@
                 
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../node_management_overview/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Using NMPs to upgrade agents automatically
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../node_management_policy/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Node management policies
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
     
   
   
@@ -2888,6 +2832,62 @@
     
   
     JSON representation of an NMP status
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../node_management_policy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Node management policies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../node_management_overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using NMPs to upgrade agents automatically
   
 
     
@@ -7094,7 +7094,7 @@
 <li><code>version</code>: This field specifies the version to use for all the configurations specified in the <code>files</code> section. Specify <code>latest</code> to get the most recent version.</li>
 </ul>
 <h2 id="manifest-example">Example<a class="headerlink" href="#manifest-example" title="Permanent link">&para;</a></h2>
-<p>The following is an example of a manifest json file. This would be a common case for a user who wants to upgrade Debian-based agents. In the <code>softwareUpgrade</code> section, the files include the agent-install.sh script and the Horizon agent software packages. The agent-install.sh script is not always necessary to include unless there was a change to the file.  The Horizon agent software package includes the <code>horizon</code> and <code>horizon-cli</code> packages for an amd64 Debian-based agent. The version is set to 2.30.0, which means that only this version will be searched for in the Management Hub. If this version does not exist for both files, then the upgrade job will fail, so it is important to make sure and run the <code>hzn nodemanagement agentfiles</code> set of commands to check filenames and versioning. Similarily, the <code>certificateUpgrade</code> and <code>configurationUpgrade</code> sections define the most common case for certificate and config upgrades. Typically, an agent will want to keep up-to-date with the latest cert and config so that it can connect to the Management Hub, but there are cases where the filename or version is different than what is displayed in the json example.</p>
+<p>The following is an example of a manifest json file. This would be a common case for a user who wants to upgrade Debian-based agents. In the <code>softwareUpgrade</code> section, the files include the agent-install.sh script and the Horizon agent software packages. The agent-install.sh script is not always necessary to include unless there was a change to the file.  The Horizon agent software package includes the <code>horizon</code> and <code>horizon-cli</code> packages for an amd64 Debian-based agent. The version is set to 2.30.0, which means that only this version will be searched for in the Management Hub. If this version does not exist for both files, then the upgrade job will fail, so it is important to make sure and run the <code>hzn nodemanagement agentfiles</code> set of commands to check filenames and versioning. Similarly, the <code>certificateUpgrade</code> and <code>configurationUpgrade</code> sections define the most common case for certificate and config upgrades. Typically, an agent will want to keep up-to-date with the latest cert and config so that it can connect to the Management Hub, but there are cases where the filename or version is different than what is displayed in the json example.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nt">"softwareUpgrade"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="nt">"files"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
@@ -7192,7 +7192,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../node_management_policy/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Node management policies">
+          <a href="../upgrading_agents_automatically/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Upgrading agents automatically">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -7202,7 +7202,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Node management policies
+                Upgrading agents automatically
               </div>
             </div>
           </a>
