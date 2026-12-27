@@ -7714,7 +7714,7 @@ This section provides detailed API documentation for the Open Horizon agent, inc
 
 # Horizon Attributes
 
-This section contains the definition for each attribute that can be set on the [POST /attribute](https://open-horizon.github.io/docs/anax/docs/api/#api-post--attribute) API or the [POST /service/config](https://open-horizon.github.io/docs/anax/docs/api/#api-post--serviceconfig) API. Attributes are used to condition the behavior of the Horizon agent and services running on the agent.
+This section contains the definition for each attribute that can be set on the [POST /attribute](https://open-horizon.github.io/docs/anax/docs/api/#api-post-attribute) API or the [POST /service/config](https://open-horizon.github.io/docs/anax/docs/api/#api-post-serviceconfig) API. Attributes are used to condition the behavior of the Horizon agent and services running on the agent.
 
 The body of the attribute section always follows this format:
 
