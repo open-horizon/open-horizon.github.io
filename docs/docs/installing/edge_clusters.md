@@ -23,4 +23,5 @@ The following sections describe how to install an edge cluster and configure ima
 - [Setup edge cluster local image registry for K3s](./setup_k3s_image_registry.md)
 - [Installing a microk8s cluster](./install_microk8s_edge_cluster.md)
 - [Setup edge cluster local image registry for MicroK8s](./setup_microk8s_image_registry.md)
+- [Installing an IBM Kubernetes Service edge cluster](./install_iks_edge_cluster.md)
 - [Setting variables to use a remote image registry](./setting_remote_image_registry.md)
