@@ -7190,10 +7190,7 @@ services in the exchange.</p>
 </ul>
 </li>
 <li>Set the environement variables <code>EXCHANGE_TLS_PASSWORD</code> and <code>EXCHANGE_TLS_TRUSTSTORE</code></li>
-<li><code>bash
-    # Example
-    export EXCHANGE_TLS_PASSWORD=mytruststorepassword
-    export EXCHANGE_TLS_TRUSTSTORE=/etc/horizon/exchange/localhost.p12</code></li>
+<li><code>bash # Example export EXCHANGE_TLS_PASSWORD=mytruststorepassword export EXCHANGE_TLS_TRUSTSTORE=/etc/horizon/exchange/localhost.p12</code></li>
 <li><code>truststore</code> expects the absolute (full) path to your intended PCKS #12 as a string.<ul>
 <li>Setting this is the mechanism by which the Exchange knows to attempt to set up TLS in the application server.</li>
 <li>Use <code>"truststore": null</code> to disable.</li>

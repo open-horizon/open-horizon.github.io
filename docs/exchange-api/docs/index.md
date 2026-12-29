@@ -272,9 +272,7 @@ Now you can disable root by setting the environment variable `export EXCHANGE_RO
 - The PKCS #12 is password protected.
   - Set `export EXCHANGE_TRUST_PW=` when wishing to not have a password on the PKCS #12
 - Set the environement variables `EXCHANGE_TLS_PASSWORD` and `EXCHANGE_TLS_TRUSTSTORE`
-- \`bash
-  # Example
-  export EXCHANGE_TLS_PASSWORD=mytruststorepassword export EXCHANGE_TLS_TRUSTSTORE=/etc/horizon/exchange/localhost.p12\`
+- `bash # Example export EXCHANGE_TLS_PASSWORD=mytruststorepassword export EXCHANGE_TLS_TRUSTSTORE=/etc/horizon/exchange/localhost.p12`
 - `truststore` expects the absolute (full) path to your intended PCKS #12 as a string.
   - Setting this is the mechanism by which the Exchange knows to attempt to set up TLS in the application server.
   - Use `"truststore": null` to disable.
